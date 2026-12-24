@@ -11,7 +11,7 @@ Conditions: medians of four scenes (one run each, one seed each) on one RTX 4090
 
 The sparse attention node belongs to ComfyUI and the 4-step LoRA to LightX2V. Neither is ours; we only measured them. Not affiliated with MiniMax, LightX2V, ComfyUI or the pi-H3 authors.
 
-Brand: Grawwww. Video: VIDEO_URL_SLOT
+Brand: Grawwww. Video: https://youtu.be/q3T_vu2tmlY
 
 No model weights are in this repository.
 
