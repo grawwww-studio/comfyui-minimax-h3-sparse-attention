@@ -1,0 +1,83 @@
+group,set_up,attention,shift_video_audio,scene,seed,size,frames,reserve_vram_gb,run,total_s,sampler_s,comfyui_peak_vram_mib
+full card,"MiniMax H3 base, 20 steps",dense,default,waving,5207,1344x768,141,0,1,497.06,474.2,21808
+full card,"MiniMax H3 base, 20 steps",sparse attention,default,waving,5207,1344x768,141,0,1,181.63,158.56,21888
+full card,"Ref2VA + LightX2V LoRA, 4 steps",dense,default,waving,5207,1344x768,141,0,1,132.04,99.0,
+full card,"Ref2VA + LightX2V LoRA, 4 steps",sparse attention,default,waving,5207,1344x768,141,0,1,58.19,36.1,21856
+full card,"Ref2VA-VSA + LightX2V LoRA, 4 steps",VSA 0.75,12 / 3,waving,5207,1344x768,141,0,1,84.58,62.35,21808
+full card,"FL2VA + LightX2V LoRA, 4 steps",dense,default,waving,5207,1344x768,141,0,1,125.49,102.94,21712
+full card,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,default,waving,5207,1344x768,141,0,1,62.45,39.19,21822
+full card,"pi-H3, 4 steps",sparse attention,12 / 3,waving,5207,1344x768,141,0,1,53.8,39.73,
+full card,"pi-H3, 2 steps",sparse attention,12 / 3,waving,5207,1344x768,141,0,1,38.62,24.53,
+full card,"MiniMax H3 base, 20 steps",dense,default,talking,5207,1344x768,141,0,1,492.82,470.36,21776
+full card,"MiniMax H3 base, 20 steps",sparse attention,default,talking,5207,1344x768,141,0,1,178.89,156.1,21728
+full card,"Ref2VA + LightX2V LoRA, 4 steps",dense,default,talking,5207,1344x768,141,0,1,131.26,98.37,21840
+full card,"Ref2VA + LightX2V LoRA, 4 steps",sparse attention,default,talking,5207,1344x768,141,0,1,57.98,36.19,21824
+full card,"Ref2VA-VSA + LightX2V LoRA, 4 steps",VSA 0.75,12 / 3,talking,5207,1344x768,141,0,1,84.51,62.56,21840
+full card,"FL2VA + LightX2V LoRA, 4 steps",dense,default,talking,5207,1344x768,141,0,1,124.68,102.32,21840
+full card,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,default,talking,5207,1344x768,141,0,1,61.73,39.0,21728
+full card,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,0,1,56.43,42.59,21984
+full card,"pi-H3, 2 steps",sparse attention,12 / 3,talking,5207,1344x768,141,0,1,38.65,24.47,21888
+full card,"MiniMax H3 base, 20 steps",dense,default,train,4103,1344x768,141,0,1,491.81,469.34,21904
+full card,"Ref2VA + LightX2V LoRA, 4 steps",dense,default,train,4103,1344x768,141,0,1,131.21,98.12,21840
+full card,"pi-H3, 4 steps",sparse attention,12 / 3,train,4103,1344x768,141,0,1,53.13,39.41,21824
+full card,"pi-H3, 2 steps",sparse attention,12 / 3,train,4103,1344x768,141,0,1,37.78,24.21,21696
+full card,"MiniMax H3 base, 20 steps",dense,default,walking,1766580932,1344x768,141,0,1,492.69,468.96,22416
+full card,"MiniMax H3 base, 20 steps",sparse attention,default,walking,1766580932,1344x768,141,0,1,179.67,155.89,21664
+full card,"Ref2VA + LightX2V LoRA, 4 steps",dense,default,walking,1766580932,1344x768,141,0,1,132.36,98.14,21840
+full card,"Ref2VA + LightX2V LoRA, 4 steps",sparse attention,default,walking,1766580932,1344x768,141,0,1,59.05,36.03,21856
+full card,"Ref2VA-VSA + LightX2V LoRA, 4 steps",VSA 0.75,12 / 3,walking,1766580932,1344x768,141,0,1,85.34,62.12,21808
+full card,"FL2VA + LightX2V LoRA, 4 steps",dense,default,walking,1766580932,1344x768,141,0,1,125.82,102.34,21712
+full card,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,default,walking,1766580932,1344x768,141,0,1,62.21,38.41,22400
+full card,"pi-H3, 4 steps",sparse attention,12 / 3,walking,1766580932,1344x768,141,0,1,54.23,39.25,21920
+full card,"pi-H3, 2 steps",sparse attention,12 / 3,walking,1766580932,1344x768,141,0,1,39.27,24.24,21696
+full card,"MiniMax H3 base, 20 steps",dense,default,clapping,9001,1344x768,141,0,1,492.79,469.89,21968
+full card,"MiniMax H3 base, 20 steps",sparse attention,default,clapping,9001,1344x768,141,0,1,178.72,156.08,21664
+full card,"Ref2VA + LightX2V LoRA, 4 steps",dense,default,clapping,9001,1344x768,141,0,1,131.6,98.28,21840
+full card,"Ref2VA + LightX2V LoRA, 4 steps",sparse attention,default,clapping,9001,1344x768,141,0,1,58.24,36.21,21792
+full card,"Ref2VA-VSA + LightX2V LoRA, 4 steps",VSA 0.75,12 / 3,clapping,9001,1344x768,141,0,1,84.6,62.67,21808
+full card,"FL2VA + LightX2V LoRA, 4 steps",dense,default,clapping,9001,1344x768,141,0,1,125.94,102.58,21776
+full card,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,default,clapping,9001,1344x768,141,0,1,61.97,38.97,21664
+full card,"pi-H3, 4 steps",sparse attention,12 / 3,clapping,9001,1344x768,141,0,1,53.64,39.45,21888
+full card,"pi-H3, 2 steps",sparse attention,12 / 3,clapping,9001,1344x768,141,0,1,38.42,24.29,21696
+full card,"Ref2VA + LightX2V LoRA, 4 steps",dense,default,"clapping, second seed",9002,1344x768,141,0,1,132.42,99.1,21840
+full card,"pi-H3, 4 steps",sparse attention,12 / 3,"clapping, second seed",9002,1344x768,141,0,1,53.64,39.64,21728
+full card,"pi-H3, 2 steps",sparse attention,12 / 3,"clapping, second seed",9002,1344x768,141,0,1,38.19,24.3,22048
+"full card, small size","Ref2VA + LightX2V LoRA, 4 steps",dense,default,talking,5207,832x480,141,0,1,46.89,26.03,22016
+"full card, small size","Ref2VA-VSA + LightX2V LoRA, 4 steps",VSA 0.75,12 / 3,talking,5207,832x480,141,0,1,42.38,26.97,21808
+"full card, small size","pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,832x480,141,0,1,31.92,20.17,22400
+"full card, small size","pi-H3, 2 steps",sparse attention,12 / 3,talking,5207,832x480,141,0,1,26.55,14.89,21824
+full card,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,6 / 3,waving,5207,1344x768,141,0,1,63.53,39.77,21888
+full card,"FL2VA + LightX2V LoRA, 4 steps",dense,6 / 3,waving,5207,1344x768,141,0,1,125.33,102.54,21872
+full card,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,6 / 3,talking,5207,1344x768,141,0,1,61.28,38.77,21984
+full card,"FL2VA + LightX2V LoRA, 4 steps",dense,6 / 3,talking,5207,1344x768,141,0,1,123.54,101.32,22288
+full card,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,6 / 3,walking,1766580932,1344x768,141,0,1,62.14,38.27,22336
+full card,"FL2VA + LightX2V LoRA, 4 steps",dense,6 / 3,walking,1766580932,1344x768,141,0,1,124.6,101.23,21840
+full card,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,6 / 3,clapping,9001,1344x768,141,0,1,61.42,38.55,21984
+full card,"FL2VA + LightX2V LoRA, 4 steps",dense,6 / 3,clapping,9001,1344x768,141,0,1,124.05,101.51,21808
+"full card, small size","FL2VA + LightX2V LoRA, 4 steps",dense,6 / 3,talking,5207,832x480,141,0,1,43.01,27.06,21952
+"full card, small size","FL2VA + LightX2V LoRA, 4 steps",sparse attention,6 / 3,talking,5207,832x480,141,0,1,36.42,20.27,21904
+memory held back,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,6 / 3,talking,5207,1344x768,141,10,1,71.73,49.49,15262
+memory held back,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,6 / 3,talking,5207,1344x768,141,10,2,71.79,49.52,15232
+memory held back,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,6 / 3,talking,5207,1344x768,141,18,1,88.01,65.48,6910
+memory held back,"FL2VA + LightX2V LoRA, 4 steps",sparse attention,6 / 3,talking,5207,1344x768,141,18,2,87.76,65.38,6912
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,12,1,70.75,,12736
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,12,2,63.97,,12896
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,14,1,61.42,,11200
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,14,2,68.68,,10560
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,832x480,141,14,1,50.11,,11248
+memory held back,"MiniMax H3 base, 20 steps",dense,default,talking,5207,1344x768,141,10,1,509.19,,15072
+memory held back,"MiniMax H3 base, 20 steps",dense,default,talking,5207,1344x768,141,10,2,510.91,,15072
+memory held back,"Ref2VA + LightX2V LoRA, 4 steps",dense,default,talking,5207,1344x768,141,10,1,138.69,,15040
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,10,1,57.69,,14832
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,10,2,58.05,,14688
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,832x480,141,10,1,36.96,,15328
+memory held back,"Ref2VA-VSA + LightX2V LoRA, 4 steps",VSA 0.75,12 / 3,talking,5207,1344x768,141,10,1,87.35,,14704
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,8,1,55.09,,16944
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,8,2,55.1,,17152
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,16,1,72.08,,8992
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,16,2,71.82,,8512
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,832x480,141,16,1,53.98,,8896
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,832x480,141,18,1,57.03,,6848
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,832x480,141,18,2,57.38,,6752
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,18,1,76.16,,6752
+memory held back,"pi-H3, 4 steps",sparse attention,12 / 3,talking,5207,1344x768,141,18,2,76.08,,6528
